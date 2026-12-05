@@ -82,7 +82,7 @@ Show all arithmetic so the user can check it. Keep scripts in natural spoken lan
 Buyers check these numbers, so one wrong figure undoes the whole reframe. Before you answer:
 
 - **Recompute every number** in the playbook, especially percentages, multiples ("X times cheaper"), and per-unit figures, which are where slips happen. Check that the same figure is used consistently across sections.
-- **Check every claim in the ready-to-use copy.** Copy gets pasted straight onto a live page or into a call, so any figure you invented (a competitor's rate, a "bought separately" total, "most students land a job in 3 months", a results statistic) must either come from the user or appear as a visible placeholder such as `[VERIFY: typical mentor session rate]`. A warning in your notes is not enough, because the notes don't get pasted.
+- **Check every claim in the ready-to-use copy.** Copy gets pasted straight onto a live page or into a call, so any figure you invented (a competitor's rate, a "bought separately" total, "most students land a job in 3 months", a results statistic) must either come from the user or appear as a visible placeholder such as `[VERIFY: typical mentor session rate]`. The same goes for loose generalisations like "most teams we talk to", "customers usually", or "people typically": they read as evidence, so keep them only if the user can back them, otherwise rephrase as a question to the buyer or mark them `[VERIFY]`. A warning in your notes is not enough, because the notes don't get pasted.
 
 See `references/examples.md` for three worked playbooks (consumer, B2B SaaS, freelance retainer) when you want a model of the expected depth and tone.
 
