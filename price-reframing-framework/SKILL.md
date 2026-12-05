@@ -77,6 +77,13 @@ Deliver a playbook with these sections:
 
 Show all arithmetic so the user can check it. Keep scripts in natural spoken language; read them aloud in your head and cut anything a real salesperson would not say.
 
+## 7. Check before you hand it over
+
+Buyers check these numbers, so one wrong figure undoes the whole reframe. Before you answer:
+
+- **Recompute every number** in the playbook, especially percentages, multiples ("X times cheaper"), and per-unit figures, which are where slips happen. Check that the same figure is used consistently across sections.
+- **Check every claim in the ready-to-use copy.** Copy gets pasted straight onto a live page or into a call, so any figure you invented (a competitor's rate, a "bought separately" total, "most students land a job in 3 months", a results statistic) must either come from the user or appear as a visible placeholder such as `[VERIFY: typical mentor session rate]`. A warning in your notes is not enough, because the notes don't get pasted.
+
 See `references/examples.md` for three worked playbooks (consumer, B2B SaaS, freelance retainer) when you want a model of the expected depth and tone.
 
 ## Honesty guardrails
@@ -86,6 +93,7 @@ These are what keep a reframe persuasive instead of manipulative, and some are l
 - **Every anchor must be real.** A "compare at" or "usually" price must be a price you or a named competitor actually charges. Invented reference prices are deceptive pricing under consumer law in the US (FTC guides on former-price comparisons), the EU (the prior-price rule for announced reductions), India (CCPA dark-pattern guidelines), and elsewhere.
 - **Conservative math only.** Undercut the lifespan, round per-unit costs up, and use the buyer's own hour and rate figures. If you need a number you do not have, mark it as an assumption for the user to confirm.
 - **No false urgency or fake scarcity** to prop up a reframe.
+- **Never trade price for a review or rating.** Incentivised reviews are banned by Google, Trustpilot, and most marketplaces, and the US FTC's rule on fake reviews (2024) fines businesses for them. A case study, a referral, or a testimonial clearly disclosed as compensated are fair trades; a star rating is not.
 - **Say when framing will not help.** If the offer does not solve a real problem, the buyer lacks budget authority, or a cheaper option truly fits them better, tell the user. For a buyer without authority, the better output is a one-page business case they can take to whoever signs.
 
 ## Gotchas
@@ -95,4 +103,4 @@ These are what keep a reframe persuasive instead of manipulative, and some are l
 - **Per-seat pricing.** Frame per person per month against that person's loaded cost or hours saved, then total for the team. Don't divide the team total by days.
 - **Usage-based pricing.** Anchor on cost per outcome (per report, per lead, per order shipped), not per day.
 - **Wrong habit benchmark.** Pick something this buyer actually spends on; a luxury comparison for a price-sensitive buyer backfires.
-- **Margin.** The reframe replaces the discount. If the user wants to discount as well, keep the two apart and make the discount conditional (annual prepay, case study rights), so it reads as a trade, not a retreat.
+- **Margin.** The reframe replaces the discount. If the user wants to discount as well, keep the two apart and make the discount conditional (annual prepay, a longer term, a reduced scope, or rights to publish a case study), so it reads as a trade, not a retreat. Don't make it conditional on a review (see the guardrails above).
